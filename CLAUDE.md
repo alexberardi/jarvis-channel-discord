@@ -27,3 +27,5 @@ when the PR changes `jarvis_package.yaml`, touches `.github/**`, adds a secret, 
 a bot permission or an outbound host, or deletes or weakens a test.
 
 **Releases are the user's.** Never push a tag or submit to Pantry.
+
+**Every fix bumps the version.** A change meant to reach users also bumps `version` in `jarvis_package.yaml` in the same PR (patch for a fix, minor for a feature). Pantry does not watch GitHub: a merge reaches users only when the user resubmits the repo, and Pantry needs a new version to publish it. Because the PR changes `jarvis_package.yaml`, it waits for the user's review.
